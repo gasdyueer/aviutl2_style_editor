@@ -205,7 +205,7 @@ python aviutl2_style_editor.py --lang ja
 #### 方法三：使用原始命令
 ```bash
 # 使用您现有的Python环境
-& E:\somepys\test312\.venv\Scripts\python.exe aviutl2_style_editor.py --lang zh
+& python aviutl2_style_editor.py --lang zh
 ```
 
 ## 🎯 支持的配置参数

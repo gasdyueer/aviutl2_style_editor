@@ -273,7 +273,7 @@ python aviutl2_style_editor.py --lang ja
 #### Method 3: Using Original Command
 ```bash
 # Using your existing Python environment
-& E:\somepys\test312\.venv\Scripts\python.exe aviutl2_style_editor.py --lang zh
+& python aviutl2_style_editor.py --lang zh
 ```
 
 ## 🔧 Startup Scripts Description
